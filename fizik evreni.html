@@ -1,0 +1,19 @@
+// Mercek simülasyonu
+const distance=document.getElementById("distance");
+distance.oninput=()=>{
+ const u=Number(distance.value);
+ const f=20;
+ const v=(f*u)/(u-f);
+ document.getElementById("distanceValue").textContent=u;
+ document.getElementById("lensResult").textContent=
+ u===f ? "Görüntü sonsuzda oluşur" :
+ "Görüntü uzaklığı: "+v.toFixed(1)+" cm";
+};
+
+renderGrid();
+renderVideos();
+showTopic(0);
+updateTorque();
+</script>
+</body>
+</html>
